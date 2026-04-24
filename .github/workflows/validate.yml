@@ -8,3 +8,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: shellcheck script.sh
+      run: shellcheck script.sh
