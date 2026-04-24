@@ -1,11 +1,9 @@
 name: Validar Script Shell
-on:
-  push:
-    branches: [ "main" ]
+on: [push]
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: shellcheck script.sh
-      run: shellcheck script.sh
+        run: shellcheck script.sh
